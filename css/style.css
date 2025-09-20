@@ -1,15 +1,15 @@
-/* Global font and body */
+
 body {
   font-family: 'Segoe UI', sans-serif;
   line-height: 1.6;
 }
 
-/* Navbar */
+
 .navbar {
   box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
 
-/* Hero / Carousel */
+
 .carousel-item {
   height: 600px;
   position: relative;
@@ -35,7 +35,7 @@ body {
   font-size: 1.2rem;
 }
 
-/* Section Headings */
+
 section h2 {
   font-weight: 700;
   margin-bottom: 40px;
@@ -52,7 +52,7 @@ section h2::after {
   border-radius: 2px;
 }
 
-/* Cards */
+
 .card {
   transition: transform 0.3s, box-shadow 0.3s;
   border: none;
@@ -79,7 +79,7 @@ section h2::after {
   box-shadow: 0 5px 15px rgba(0,0,0,0.3);
 }
 
-/* Footer */
+
 footer {
   background: linear-gradient(90deg, #0d6efd, #6610f2);
   color: #fff;
@@ -90,7 +90,7 @@ footer p {
   margin: 0;
 }
 
-/* Forms */
+
 form input, form textarea {
   border-radius: 10px;
 }
@@ -99,7 +99,6 @@ form button {
   border-radius: 50px;
 }
 
-/* Sections spacing */
 section {
   padding: 80px 0;
 }
